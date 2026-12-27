@@ -1,0 +1,34 @@
+.shell { min-height: 100dvh; background: #f8f7f3; color: #252821; }
+.header { display: flex; justify-content: space-between; align-items: center; padding: 20px clamp(20px, 5vw, 72px); border-bottom: 1px solid #d9dcd2; }
+.brand { display: flex; gap: 12px; align-items: center; color: inherit; text-decoration: none; font-size: 25px; font-weight: 700; }
+.brand span { background: #3e5947; color: white; border-radius: 12px; padding: 7px 13px; }
+.badge, .notice { background: #e4ebe1; color: #36513e; border-radius: 12px; padding: 9px 14px; font-size: 13px; }
+.layout { max-width: 1280px; margin: auto; display: grid; grid-template-columns: minmax(230px, 340px) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); padding: 42px clamp(20px, 5vw, 72px); }
+.intro { position: sticky; top: 25px; align-self: start; }
+.eyebrow, .label { color: #49614d; font-weight: 700; letter-spacing: 1.5px; font-size: 11px; }
+.intro h1 { font-size: clamp(36px, 4vw, 59px); line-height: 1.05; letter-spacing: -2px; margin: 15px 0; }
+.intro p { color: #626a60; line-height: 1.6; }
+.notice { display: inline-block; margin: 12px 0; }
+.reset, .examples button, .choices button, .resultBar button { background: white; color: #36513e; border: 1px solid #d9dcd2; }
+.reset { display: block; margin-top: 12px; }
+.workspace { min-width: 0; }
+.thread { display: grid; gap: 18px; }
+.examples, .question { display: grid; gap: 9px; border: 1px solid #d9dcd2; background: white; border-radius: 16px; padding: 18px; }
+.examples button { text-align: left; }
+.turn { min-width: 0; }
+.userText { background: #e4ebe1; padding: 13px 16px; border-radius: 14px; overflow-wrap: anywhere; line-height: 1.5; }
+.result { border: 1px solid #d9dcd2; border-radius: 16px; overflow: hidden; margin-top: 10px; background: white; }
+.resultBar, .composerBar { display: flex; gap: 8px; align-items: center; justify-content: space-between; padding: 12px; font-size: 13px; color: #626a60; }
+.composer { background: white; border: 1px solid #d9dcd2; border-radius: 18px; padding: 12px; margin-top: 20px; }
+.composer textarea { width: 100%; border: 0; resize: vertical; padding: 8px; outline-offset: 2px; }
+.composerBar { padding: 4px 0; }
+.composerBar button { background: #3e5947; color: white; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.status { color: #49614d; background: #e4ebe1; padding: 12px; border-radius: 12px; }
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; padding-top: 22px; }
+  .intro { position: static; }
+  .intro h1 { font-size: 36px; }
+  .header { padding: 14px 20px; }
+}
+
