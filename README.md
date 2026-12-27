@@ -57,10 +57,13 @@ Open http://localhost:3000. Choose Image or Video, enter a brief and generate. A
 
 The planned 1–2 day allocation is 4 hours for the Agent request and stream, 3 hours for the chat and media views, 2 hours for history and references, and 2 hours for recovery and documentation. These are planning estimates. The application is intended for a local single-user demo. Browser storage is device specific and media URLs may expire.
 
-## Submission
+## Live Deployment
 
-Submit the repository and one-page write-up to careers@email.gostudio.ai within five days of receiving the assignment. Ensure the repository is accessible to reviewers. A 3–5 minute demo video and live deployment are optional. Record a real generation only after Agent access works.
+[Open Frame Creative Agent](https://frame-creative-agent.vercel.app/demo)
 
+## Source Code
+
+[GitHub Repository](https://github.com/somil111/frame-creative-agent)
 ## References
 
 https://fal.ai/docs/documentation/agent/sdk/quickstart
